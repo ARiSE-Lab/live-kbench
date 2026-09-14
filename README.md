@@ -3,6 +3,8 @@
 <a href="https://arxiv.org/abs/2602.02690"><img src="https://img.shields.io/badge/arxiv-2602.02690-red?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=black" alt="arxiv 2602.02690"></a>
 <a href="https://huggingface.co/datasets/live-kbench/live-kbench"><img src="https://img.shields.io/badge/🤗%20Dataset-live--kbench-blue?style=for-the-badge" alt="HuggingFace Dataset"></a>
 
+**Check out our leaderboard! [link](https://karena.io)**
+
 **[ICML 2026] Outrunning LLM Cutoffs: A Live Kernel Crash Resolution Benchmark for All**
 
 *Chenxi Huang, Alex Mathai, Feiyang Yu, Aleksandr Nogikh, Petros Maniatis, Franjo Ivančić, Eugene Wu, Kostis Kaffes, Junfeng Yang, and Baishakhi Ray*
